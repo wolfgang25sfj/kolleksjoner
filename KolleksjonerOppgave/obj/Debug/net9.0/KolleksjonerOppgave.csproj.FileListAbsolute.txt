@@ -1,0 +1,14 @@
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\bin\Debug\net9.0\KolleksjonerOppgave.exe
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\bin\Debug\net9.0\KolleksjonerOppgave.deps.json
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\bin\Debug\net9.0\KolleksjonerOppgave.runtimeconfig.json
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\bin\Debug\net9.0\KolleksjonerOppgave.dll
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\bin\Debug\net9.0\KolleksjonerOppgave.pdb
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.AssemblyInfoInputs.cache
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.AssemblyInfo.cs
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.csproj.CoreCompileInputs.cache
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.dll
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\refint\KolleksjonerOppgave.dll
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.pdb
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\KolleksjonerOppgave.genruntimeconfig.cache
+C:\Users\wolfg\Desktop\kolleksjoner\KolleksjonerOppgave\obj\Debug\net9.0\ref\KolleksjonerOppgave.dll
